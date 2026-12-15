@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="76dp"
+    android:height="76dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- 徽章底 -->
+    <path android:pathData="M30,6 H66 A24,24 0 0 1 90,30 V66 A24,24 0 0 1 66,90 H30 A24,24 0 0 1 6,66 V30 A24,24 0 0 1 30,6 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="10"
+                android:startY="8"
+                android:endX="88"
+                android:endY="90"
+                android:type="linear">
+                <item android:color="#FF24306A" android:offset="0" />
+                <item android:color="#FF141C3E" android:offset="0.55" />
+                <item android:color="#FF0B1020" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- 右上紫色光晕 -->
+    <path android:pathData="M80,16 A30,30 0 1 1 80,76 A30,30 0 1 1 80,16 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="80"
+                android:centerY="46"
+                android:gradientRadius="34">
+                <item android:color="#668B7CFF" android:offset="0" />
+                <item android:color="#008B7CFF" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- 左下薄荷光晕 -->
+    <path android:pathData="M18,64 A30,30 0 1 1 18,124 A30,30 0 1 1 18,64 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="18"
+                android:centerY="94"
+                android:gradientRadius="34">
+                <item android:color="#405EEAD4" android:offset="0" />
+                <item android:color="#005EEAD4" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- 徽章描边 -->
+    <path
+        android:pathData="M30,6.5 H66 A23.5,23.5 0 0 1 89.5,30 V66 A23.5,23.5 0 0 1 66,89.5 H30 A23.5,23.5 0 0 1 6.5,66 V30 A23.5,23.5 0 0 1 30,6.5 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#3DFFFFFF"
+        android:strokeWidth="1" />
+
+    <!-- 左侧薄荷屏幕 -->
+    <path
+        android:pathData="M15,22 H35 A5,5 0 0 1 40,27 V51 A5,5 0 0 1 35,56 H15 A5,5 0 0 1 10,51 V27 A5,5 0 0 1 15,22 Z"
+        android:fillColor="#335EEAD4"
+        android:strokeColor="#FF5EEAD4"
+        android:strokeWidth="2.6" />
+    <path
+        android:pathData="M16,43 H33 M16,48.5 H26"
+        android:fillColor="#00000000"
+        android:strokeColor="#B35EEAD4"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round" />
+
+    <!-- 右侧紫色屏幕 -->
+    <path
+        android:pathData="M61,40 H81 A5,5 0 0 1 86,45 V69 A5,5 0 0 1 81,74 H61 A5,5 0 0 1 56,69 V45 A5,5 0 0 1 61,40 Z"
+        android:fillColor="#338B7CFF"
+        android:strokeColor="#FFA79BFF"
+        android:strokeWidth="2.6" />
+    <path
+        android:pathData="M62,58 H79 M62,63.5 H72"
+        android:fillColor="#00000000"
+        android:strokeColor="#B3A79BFF"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round" />
+
+    <!-- 指向右侧的箭头（薄荷→紫） -->
+    <path
+        android:pathData="M42,34 H54 M49,29.5 L54.5,34 L49,38.5"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF4F6FF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- 指向左侧的箭头（紫→薄荷） -->
+    <path
+        android:pathData="M54,62 H42 M47,57.5 L41.5,62 L47,66.5"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF4F6FF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

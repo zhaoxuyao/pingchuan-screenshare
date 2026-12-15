@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.72"
+        android:scaleY="0.72"
+        android:translateX="19.44"
+        android:translateY="19.44">
+        <!-- 左侧薄荷屏幕 -->
+        <path
+            android:pathData="M15,22 H35 A5,5 0 0 1 40,27 V51 A5,5 0 0 1 35,56 H15 A5,5 0 0 1 10,51 V27 A5,5 0 0 1 15,22 Z"
+            android:fillColor="#335EEAD4"
+            android:strokeColor="#FF5EEAD4"
+            android:strokeWidth="2.8" />
+        <path
+            android:pathData="M16,43 H33 M16,48.5 H26"
+            android:fillColor="#00000000"
+            android:strokeColor="#B35EEAD4"
+            android:strokeWidth="2.4"
+            android:strokeLineCap="round" />
+
+        <!-- 右侧紫色屏幕 -->
+        <path
+            android:pathData="M61,40 H81 A5,5 0 0 1 86,45 V69 A5,5 0 0 1 81,74 H61 A5,5 0 0 1 56,69 V45 A5,5 0 0 1 61,40 Z"
+            android:fillColor="#338B7CFF"
+            android:strokeColor="#FFA79BFF"
+            android:strokeWidth="2.8" />
+        <path
+            android:pathData="M62,58 H79 M62,63.5 H72"
+            android:fillColor="#00000000"
+            android:strokeColor="#B3A79BFF"
+            android:strokeWidth="2.4"
+            android:strokeLineCap="round" />
+
+        <!-- 双向箭头 -->
+        <path
+            android:pathData="M42,34 H54 M49,29.5 L54.5,34 L49,38.5"
+            android:fillColor="#00000000"
+            android:strokeColor="#FFF4F6FF"
+            android:strokeWidth="3.4"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M54,62 H42 M47,57.5 L41.5,62 L47,66.5"
+            android:fillColor="#00000000"
+            android:strokeColor="#FFF4F6FF"
+            android:strokeWidth="3.4"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

@@ -1,0 +1,24 @@
+# 构建中间产物
+/build/
+/tests/build/
+/tests/build-android/
+*.class
+*.dex
+*.idsig
+*.apk.idsig
+
+# 本地签名密钥：scripts/build-apk.ps1 会在缺失时自动生成
+/keystore/
+
+# 本地/临时文件
+*.log
+*.tmp
+/tmp/
+/out/
+
+# IDE / 系统
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

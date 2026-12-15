@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 基础色板：深夜蓝 -->
+    <color name="bg_deep">#0B1020</color>
+    <color name="bg_deep_2">#101833</color>
+    <color name="bg_card">#141C33</color>
+    <color name="bg_card_hi">#1B2444</color>
+    <color name="bg_input">#0F1730</color>
+    <color name="bg_pill">#1A2342</color>
+    <color name="bg_stat">#19223F</color>
+    <color name="stroke_subtle">#26FFFFFF</color>
+    <color name="stroke_card">#1FFFFFFF</color>
+    <color name="divider">#14FFFFFF</color>
+
+    <!-- 品牌色：薄荷绿 + 紫罗兰 -->
+    <color name="mint">#5EEAD4</color>
+    <color name="mint_dark">#2DD4BF</color>
+    <color name="mint_deep">#06231F</color>
+    <color name="violet">#8B7CFF</color>
+    <color name="violet_dark">#6D5CE8</color>
+    <color name="violet_light">#B0A6FF</color>
+    <color name="violet_deep">#151033</color>
+
+    <!-- 文字 -->
+    <color name="text_primary">#F4F6FF</color>
+    <color name="text_secondary">#A7B0CC</color>
+    <color name="text_tertiary">#7B86A6</color>
+    <color name="text_muted">#5D6888</color>
+    <color name="text_on_mint">#06231F</color>
+    <color name="text_on_violet">#0F0B2E</color>
+
+    <!-- 语义色 -->
+    <color name="danger">#F87171</color>
+    <color name="danger_dark">#DC2626</color>
+    <color name="danger_light">#FCA5A5</color>
+    <color name="danger_deep">#2A1018</color>
+    <color name="amber">#FBBF24</color>
+    <color name="amber_deep">#2A2210</color>
+    <color name="success">#34D399</color>
+    <color name="scrim">#CC050812</color>
+    <color name="scrim_soft">#99050B18</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>
